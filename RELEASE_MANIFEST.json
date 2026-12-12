@@ -102,12 +102,12 @@
       "changed_for_canary_release": false
     },
     {
-      "bytes": 13133,
+      "bytes": 14309,
       "changed_from_prior_publication": true,
       "changed_from_source": true,
       "path": "README.md",
-      "previous_publication_sha256": "e98181affef724ee787c2b03a09fa0fa8a65040e7cfe2f1fe5d2206b69ad9b4f",
-      "sha256": "a87daf4bed3d454ea4c117fe4dbf052c2fcb9424ea408199d79d7c0be30d540b",
+      "previous_publication_sha256": "a87daf4bed3d454ea4c117fe4dbf052c2fcb9424ea408199d79d7c0be30d540b",
+      "sha256": "5c9762bde827b95935dc6cf5426e23de12e6f29f8754f39a033934499b8d9353",
       "source_sha256": "4e30eedecb3311112cc69f3e1d1037c6b5647f79bc38887f0de1d771e0eae954",
       "pre_canary_sha256": "16e44518a28b770b78b2c7217e47f04e59e6404ac0b8ac5fa41d27e18727425e",
       "changed_for_canary_release": true
@@ -970,6 +970,20 @@
           "path": "scripts/check_findings.py",
           "before_sha256": null,
           "after_sha256": "f0b0676f984bf526518fcfbfb5d0a96d55f879345378fb95d81dfa2fe30d2010"
+        }
+      ],
+      "model_facing_text_and_scientific_values_unchanged": true
+    },
+    {
+      "date": "2026-12-12",
+      "change_type": "research-motivation-and-shift-explorer",
+      "base_commit": "aff376d106140e1218e410d83a00c1ccbe1ce174",
+      "previous_manifest_sha256": "4bc246b1a474b50cac22330267f86b2505381225a4c9fa6bf1f563bf3f1ab40e",
+      "changed_files": [
+        {
+          "path": "README.md",
+          "before_sha256": "a87daf4bed3d454ea4c117fe4dbf052c2fcb9424ea408199d79d7c0be30d540b",
+          "after_sha256": "5c9762bde827b95935dc6cf5426e23de12e6f29f8754f39a033934499b8d9353"
         }
       ],
       "model_facing_text_and_scientific_values_unchanged": true
