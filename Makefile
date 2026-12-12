@@ -1,4 +1,4 @@
-.PHONY: setup test demo replays smoke mcp-smoke check
+.PHONY: setup test demo replays smoke mcp-smoke findings check
 
 PYTHON ?= .venv/bin/python
 
@@ -22,4 +22,7 @@ smoke:
 mcp-smoke:
 	$(PYTHON) scripts/mcp_smoke.py
 
-check: test demo replays smoke mcp-smoke
+findings:
+	$(PYTHON) scripts/check_findings.py
+
+check: findings test demo replays smoke mcp-smoke
